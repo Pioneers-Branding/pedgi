@@ -5,12 +5,21 @@ DirectoryIndex index.html index.php
   RewriteEngine On
   RewriteBase /
 
-  # 1. Trailing slash redirect for physical directories
+  # 1. Redirect explicit /index.html requests to / (301) without looping DirectoryIndex
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ https://pedgi.com/ [R=301,L]
+
+  # 2. Force HTTPS and non-www (301 redirect all http:// and www. to https://pedgi.com)
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^(.*)$ https://pedgi.com/$1 [R=301,L]
+
+  # 3. Trailing slash redirect for physical directories
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_URI} !/$
-  RewriteRule ^(.*)$ /$1/ [R=301,L]
+  RewriteRule ^(.*)$ https://pedgi.com/$1/ [R=301,L]
 
-  # 2. Rewrite clean URLs without .html to their corresponding .html files
+  # 4. Rewrite clean URLs without .html to their corresponding .html files
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME}.html -f
