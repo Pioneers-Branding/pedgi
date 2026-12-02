@@ -119,7 +119,7 @@ function parseFileMetadata(file) {
     priority = '0.9';
     changefreq = 'monthly';
     category = 'Specialized Pediatric GI Services';
-  } else if (file.relPath === 'children-s-medical-care.html') {
+  } else if (file.relPath === 'children-s-medical-care.html' || file.relPath.startsWith('locations/')) {
     priority = '0.8';
     changefreq = 'monthly';
     category = 'Clinic Locations';
