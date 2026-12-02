@@ -5,25 +5,31 @@ DirectoryIndex index.html index.php
   RewriteEngine On
   RewriteBase /
 
-  # 1. Redirect explicit /index.html requests to / (301) without looping DirectoryIndex
+  # 1. Duplicate index URLs -> their canonical page (one hop, straight to https://pedgi.com)
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ https://pedgi.com/ [R=301,L]
 
-  # 2. Force HTTPS and non-www (301 redirect all http:// and www. to https://pedgi.com)
+  RewriteCond %{THE_REQUEST} \s/+services/index\.html[\s?] [NC]
+  RewriteRule ^services/index\.html$ https://pedgi.com/services/ [R=301,L]
+
+  RewriteRule ^blog/?$ https://pedgi.com/blog.html [R=301,L]
+  RewriteRule ^blog/index\.html$ https://pedgi.com/blog.html [R=301,L]
+
+  # 2. Force HTTPS and non-www
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^(.*)$ https://pedgi.com/$1 [R=301,L]
 
-  # 3. Trailing slash redirect for physical directories
+  # 3. Trailing slash for physical directories
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_URI} !/$
   RewriteRule ^(.*)$ https://pedgi.com/$1/ [R=301,L]
 
-  # 4. Rewrite clean URLs without .html to their corresponding .html files
+  # 4. Extensionless URLs -> 301 to the .html page (one indexable URL per page)
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME}.html -f
-  RewriteRule ^(.+?)/?$ $1.html [L,QSA]
+  RewriteRule ^(.+?)/?$ https://pedgi.com/$1.html [R=301,L]
 </IfModule>
 
 # Caching and Compression Headers
