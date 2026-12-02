@@ -12,8 +12,11 @@ DirectoryIndex index.html index.php
   RewriteCond %{THE_REQUEST} \s/+services/index\.html[\s?] [NC]
   RewriteRule ^services/index\.html$ https://pedgi.com/services/ [R=301,L]
 
-  RewriteRule ^blog/?$ https://pedgi.com/blog.html [R=301,L]
-  RewriteRule ^blog/index\.html$ https://pedgi.com/blog.html [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+blog/index\.html[\s?] [NC]
+  RewriteRule ^blog/index\.html$ https://pedgi.com/blog/ [R=301,L]
+
+  # Blog index lives at /blog/ (OLS adds the slash to /blog itself before rewrites run, so that stays one hop)
+  RewriteRule ^blog\.html$ https://pedgi.com/blog/ [R=301,L]
 
   # 2. Force HTTPS and non-www
   RewriteCond %{HTTPS} !=on [OR]

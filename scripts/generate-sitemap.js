@@ -16,7 +16,6 @@ const SITEMAP_PATH = path.join(ROOT_DIR, 'sitemap.xml');
 
 // Files explicitly excluded (duplicates or utility pages)
 const EXCLUDED_FILES = new Set([
-  'blog/index.html', // Duplicate mirror of blog.html
   'thank-you.html'   // Confirmation page with noindex
 ]);
 
@@ -98,6 +97,8 @@ function parseFileMetadata(file) {
     // Determine default canonical URL
     if (file.relPath === 'index.html') {
       canonicalUrl = `${BASE_URL}/`;
+    } else if (file.relPath.endsWith('/index.html')) {
+      canonicalUrl = `${BASE_URL}/${file.relPath.slice(0, -'index.html'.length)}`;
     } else {
       canonicalUrl = `${BASE_URL}/${file.relPath}`;
     }
@@ -131,7 +132,7 @@ function parseFileMetadata(file) {
     priority = '0.8';
     changefreq = 'monthly';
     category = 'Patient Resources';
-  } else if (file.relPath === 'blog.html') {
+  } else if (file.relPath === 'blog/index.html') {
     priority = '0.8';
     changefreq = 'weekly';
     category = 'Blog';
