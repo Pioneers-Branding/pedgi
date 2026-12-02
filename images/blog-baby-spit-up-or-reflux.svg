@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Parent guide: baby spit-up or reflux">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#064F5E"/><stop offset=".55" stop-color="#0A6B7E"/><stop offset="1" stop-color="#1EA5BC"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <circle cx="1040" cy="140" r="220" fill="#fff" opacity=".06"/><circle cx="120" cy="720" r="260" fill="#fff" opacity=".05"/>
+  <g transform="translate(600 300)" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M-60 -170h120M-45 -170v40h90v-40"/><path d="M-70 -130h140l-20 260a30 30 0 0 1-30 28h-40a30 30 0 0 1-30-28z"/><path d="M-60 -40h120" stroke="#7AE8F4"/><path d="M150 -40c40 20 40 60 0 80M200 -70c60 40 60 100 0 140" stroke="#7AE8F4"/></g>
+  <text x="600" y="590" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="56" font-weight="800" fill="#fff">Is It Spit-Up or Reflux?</text>
+  <text x="600" y="660" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" fill="#B2E8EE">PEDGI · Pediatric GI Parent Guide</text>
+</svg>
