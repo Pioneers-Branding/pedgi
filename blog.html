@@ -11,18 +11,23 @@
   <meta name="keywords"
     content="pediatric GI blog, pediatric gastroenterology articles, children digestive health resources, pediatric GI Tampa Bay, pediatric reflux, children constipation guide" />
   <link rel="canonical" href="https://pedgi.com/blog.html" />
-
-  <!-- OpenGraph Tags -->
+  <meta property="og:site_name" content="PEDGI – Pediatric Gastroenterology &amp; Nutrition of Tampa Bay" />
   <meta property="og:title" content="Pediatric GI Blog &amp; Educational Resources | PEDGI Tampa Bay" />
-  <meta property="og:description"
-    content="Helpful information for parents and families about children's digestive health, nutrition, gastrointestinal conditions, symptoms, and pediatric GI care." />
-  <meta property="og:image" content="images/new-logo1.png" />
+  <meta property="og:description" content="Pediatric GI blog and parent guides from PEDGI Tampa Bay. Read specialist articles on children's digestive health, acid reflux, constipation, and IBD." />
+  <meta property="og:url" content="https://pedgi.com/blog.html" />
+  <meta property="og:image" content="https://pedgi.com/images/new-logo1.png" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pediatric GI Blog &amp; Educational Resources | PEDGI Tampa Bay" />
+  <meta name="twitter:description" content="Pediatric GI blog and parent guides from PEDGI Tampa Bay. Read specialist articles on children's digestive health, acid reflux, constipation, and IBD." />
+  <meta name="twitter:image" content="https://pedgi.com/images/new-logo1.png" />
+
 
   <!-- CSS & Fonts -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2.2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 
   <!-- Critical Blog Page Inline Styles to guarantee layout integrity under all cache/resolution scenarios -->
   <style id="pedgi-blog-critical-styles">
@@ -306,6 +311,12 @@
               <li><a class="dropdown-item" href="services/ulcerative-colitis.html">Ulcerative Colitis</a></li>
               <li><a class="dropdown-item" href="services/constipation.html">Constipation</a></li>
               <li><a class="dropdown-item" href="services/diarrhea.html">Diarrhea</a></li>
+              <li><a class="dropdown-item" href="/services/eosinophilic-esophagitis.html">Eosinophilic Esophagitis (EoE)</a></li>
+              <li><a class="dropdown-item" href="/services/celiac-disease.html">Celiac Disease</a></li>
+              <li><a class="dropdown-item" href="/services/liver-disease.html">Liver Disease</a></li>
+              <li><a class="dropdown-item" href="/services/feeding-problems.html">Feeding Problems &amp; Food Intolerance</a></li>
+              <li><a class="dropdown-item" href="/services/endoscopy-colonoscopy.html">Endoscopy &amp; Colonoscopy</a></li>
+              <li><a class="dropdown-item" href="/services/">All Services</a></li>
             </ul>
           </li>
           <li class="nav-item dropdown">
@@ -375,6 +386,38 @@
       <div id="blogContainer">
         <!-- Static pre-rendered cards for SEO & instant display; filtered dynamically by window.pedgiBlogPosts -->
         <div class="row g-4" id="blogGrid">
+          <div class="col-lg-4 col-md-6 col-12">
+            <article class="blog-card h-100">
+              <div class="blog-card-img-wrap">
+                <span class="blog-card-category-badge">Procedure Guide</span>
+                <img src="images/blog-endoscopy-prep.svg" alt="How to Prepare Your Child for an Endoscopy or Colonoscopy" class="blog-card-img img-fluid" width="1200" height="800" loading="lazy">
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-card-meta"><span><i class="bi bi-calendar3 me-1"></i>December 3, 2026</span></div>
+                <h3 class="blog-card-title">How to Prepare Your Child for an Endoscopy or Colonoscopy</h3>
+                <p class="blog-card-excerpt">What to tell your child at each age, fasting and bowel prep tips, what happens on the day, and what recovery looks like after a pediatric endoscopy.</p>
+                <div class="blog-card-footer">
+                  <a href="blog/preparing-your-child-for-endoscopy.html" class="blog-card-link">Read Article <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <article class="blog-card h-100">
+              <div class="blog-card-img-wrap">
+                <span class="blog-card-category-badge">Parent Guide</span>
+                <img src="images/blog-when-to-see-pediatric-gi.svg" alt="When Should My Child See a Pediatric Gastroenterologist?" class="blog-card-img img-fluid" width="1200" height="800" loading="lazy">
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-card-meta"><span><i class="bi bi-calendar3 me-1"></i>December 3, 2026</span></div>
+                <h3 class="blog-card-title">When Should My Child See a Pediatric Gastroenterologist?</h3>
+                <p class="blog-card-excerpt">The signs that mean it is time for a pediatric GI specialist, when to go to the ER instead, how referrals work and what happens at the first visit.</p>
+                <div class="blog-card-footer">
+                  <a href="blog/when-to-see-a-pediatric-gastroenterologist.html" class="blog-card-link">Read Article <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
           <div class="col-lg-4 col-md-6 col-12">
             <article class="blog-card h-100">
               <div class="blog-card-img-wrap">
@@ -611,6 +654,12 @@
       </div>
     </div>
   </footer>
+  <!-- MOBILE CALL BAR -->
+  <div class="mobile-cta-bar d-lg-none" role="navigation" aria-label="Call or book">
+    <a href="tel:8138704438" class="mobile-cta-call"><i class="bi bi-telephone-fill me-1"></i>Call (813) 870-4438</a>
+    <a href="/contact.html" class="mobile-cta-book"><i class="bi bi-calendar-check me-1"></i>Request Visit</a>
+  </div>
+
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -631,6 +680,24 @@
      * }
      */
     window.pedgiBlogPosts = [
+      {
+        id: 'preparing-your-child-for-endoscopy',
+        title: 'How to Prepare Your Child for an Endoscopy or Colonoscopy',
+        category: 'Procedure Guide',
+        date: 'December 3, 2026',
+        excerpt: 'What to tell your child at each age, fasting and bowel prep tips, what happens on the day, and what recovery looks like after a pediatric endoscopy.',
+        image: 'images/blog-endoscopy-prep.svg',
+        url: 'blog/preparing-your-child-for-endoscopy.html'
+      },
+      {
+        id: 'when-to-see-a-pediatric-gastroenterologist',
+        title: 'When Should My Child See a Pediatric Gastroenterologist?',
+        category: 'Parent Guide',
+        date: 'December 3, 2026',
+        excerpt: 'The signs that mean it is time for a pediatric GI specialist, when to go to the ER instead, how referrals work and what happens at the first visit.',
+        image: 'images/blog-when-to-see-pediatric-gi.svg',
+        url: 'blog/when-to-see-a-pediatric-gastroenterologist.html'
+      },
       {
         id: 'what-causes-crohns-disease-in-children',
         title: 'What Causes Crohn’s Disease in Children? Symptoms & Risk Factors',

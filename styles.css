@@ -2270,4 +2270,23 @@ a {
   border-color: var(--secondary);
   box-shadow: var(--shadow-md);
   color: var(--primary-dark);
-}
+}
+/* ---- Long-form condition pages ---- */
+.service-prose p { margin-bottom: 1rem; line-height: 1.75; }
+.service-prose ul { padding-left: 1.2rem; margin-bottom: 1.25rem; }
+.service-prose li { margin-bottom: .5rem; line-height: 1.65; }
+.service-prose a { color: var(--primary); font-weight: 600; text-decoration: underline; }
+
+/* ---- Sticky mobile call / book bar ---- */
+.mobile-cta-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1040;
+  display: flex; gap: 8px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+  background: #fff; box-shadow: 0 -4px 16px rgba(13, 39, 51, .15);
+}
+.mobile-cta-bar a {
+  flex: 1; display: flex; align-items: center; justify-content: center;
+  min-height: 48px; border-radius: 10px; font-weight: 700; font-size: 15px; text-decoration: none;
+}
+.mobile-cta-call { background: var(--primary); color: #fff; }
+.mobile-cta-book { background: var(--teal-pale); color: var(--primary-dark); border: 1px solid var(--teal-soft); }
+@media (max-width: 991.98px) { body { padding-bottom: 72px; } }
